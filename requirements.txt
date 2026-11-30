@@ -1,0 +1,7 @@
+numpy>=1.24
+biopython>=1.81
+pytest>=7.0
+numba>=0.59
+textual>=0.60
+nvidia-ml-py>=12.0     # provides the `pynvml` module used for GPU memory stats
+# Week 3: dask, distributed, dask-cuda (Linux + NVIDIA GPU only)
